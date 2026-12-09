@@ -10,7 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
-- interior.jpg — https://www.pexels.com/photo/modern-car-in-black-interior-7290401/. Автор Mike Bird. Pexels License (https://www.pexels.com/license/)
-- headlight.jpg — https://www.pexels.com/photo/headlight-of-a-black-car-13811137/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
+- auto-40426748.jpg — https://www.pexels.com/photo/sleek-sports-car-with-illuminated-headlights-40426748/. Автор FBO Media. Pexels License (https://www.pexels.com/license/)
+- auto-10632432.jpg — https://www.pexels.com/photo/black-lexus-car-parked-on-the-garage-10632432/. Автор Omar Ramadan. Pexels License (https://www.pexels.com/license/)
+- auto-4157182.jpg — https://www.pexels.com/photo/modern-shiny-cars-on-black-surface-4157182/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- auto-15169668.jpg — https://www.pexels.com/photo/close-up-photo-of-glossy-sports-car-15169668/. Автор Joshua Lim. Pexels License (https://www.pexels.com/license/)
+- auto-9957305.jpg — https://www.pexels.com/photo/close-up-of-a-car-s-window-9957305/. Автор Lina Sali. Pexels License (https://www.pexels.com/license/)
+- auto-18293868.jpg — https://www.pexels.com/photo/close-up-of-car-headlights-18293868/. Автор Volkan Zengin. Pexels License (https://www.pexels.com/license/)
+- auto-33987748.jpg — https://www.pexels.com/photo/close-up-of-a-white-sports-car-headlight-at-night-33987748/. Автор Vladislav Lolenko. Pexels License (https://www.pexels.com/license/)

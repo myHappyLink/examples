@@ -50,21 +50,21 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Работа с шиной в мастерской",
+      "caption": "Работа с шиной в мастерской",
+      "source": "https://www.pexels.com/photo/person-holding-a-tire-5260115/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Работа под капотом",
+      "caption": "Работа под капотом",
+      "source": "https://www.pexels.com/photo/a-man-working-on-a-car-8478254/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Диск и протектор шины",
+      "caption": "Диск и протектор шины",
+      "source": "https://www.pexels.com/photo/close-up-of-car-tire-and-wheel-rim-on-road-31574041/"
     },
     {
       "src": "assets/images/gallery-4.jpg",

@@ -50,27 +50,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Автомобиль перед въездом в гараж",
+      "caption": "Автомобиль перед въездом в гараж",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-parked-next-to-garage-4885976/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Автомобильная оптика",
-      "caption": "Автомобильная оптика",
-      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
+      "alt": "Чистка сиденья",
+      "caption": "Чистка сиденья",
+      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Уход за стёклами красного автомобиля",
+      "caption": "Уход за стёклами красного автомобиля",
+      "source": "https://www.pexels.com/photo/man-hand-cleaning-car-windows-6369305/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Светодиодная фара крупным планом",
+      "caption": "Светодиодная фара крупным планом",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-headlight-close-up-at-night-33385778/"
     }
   ],
   "photoEstimate": false,

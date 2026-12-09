@@ -11,7 +11,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-29909538.jpg — https://www.pexels.com/photo/car-tire-maintenance-with-heat-gun-in-workshop-29909538/. Автор Kağan Karatay. Pexels License (https://www.pexels.com/license/)
 - wheel-service.jpg — https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/. Автор Andrea Piacquadio. Pexels License (https://www.pexels.com/license/)
-- repair-garage.jpg — https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-8985514.jpg — https://www.pexels.com/photo/car-on-a-lifter-inside-a-garage-8985514/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
+- auto-8470881.jpg — https://www.pexels.com/photo/man-repairing-broken-car-8470881/. Автор Anastasia Shuraeva. Pexels License (https://www.pexels.com/license/)
+- auto-3894037.jpg — https://www.pexels.com/photo/tire-and-rim-3894037/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- auto-35149474.jpg — https://www.pexels.com/photo/car-polishing-process-in-a-workshop-35149474/. Автор Melih Can. Pexels License (https://www.pexels.com/license/)

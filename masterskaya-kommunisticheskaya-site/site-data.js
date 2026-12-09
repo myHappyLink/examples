@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Фара и линия капота",
+      "caption": "Фара и линия капота",
+      "source": "https://www.pexels.com/photo/close-up-of-car-headlights-18293868/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Фара белого спортивного автомобиля",
+      "caption": "Фара белого спортивного автомобиля",
+      "source": "https://www.pexels.com/photo/close-up-of-a-white-sports-car-headlight-at-night-33987748/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Полировка тёмного капота",
+      "caption": "Полировка тёмного капота",
+      "source": "https://www.pexels.com/photo/a-person-polishing-the-black-car-5233259/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Передняя оптика и бампер",
+      "caption": "Передняя оптика и бампер",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-a-car-headlight-13954139/"
     }
   ],
   "photoEstimate": true,

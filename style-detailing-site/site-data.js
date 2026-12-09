@@ -50,9 +50,9 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Кузов и колёса спортивного автомобиля",
+      "caption": "Кузов и колёса спортивного автомобиля",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-in-indoor-garage-setting-28467923/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
@@ -62,15 +62,15 @@ window.SITE_DATA = {
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Кузов в окрасочном цехе",
+      "caption": "Кузов в окрасочном цехе",
+      "source": "https://www.pexels.com/photo/car-body-in-factory-17992463/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Тёмный автомобиль в крытом паркинге",
+      "caption": "Тёмный автомобиль в крытом паркинге",
+      "source": "https://www.pexels.com/photo/black-car-parked-with-lights-on-11500967/"
     }
   ],
   "photoEstimate": true,

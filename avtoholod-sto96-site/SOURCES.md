@@ -11,6 +11,8 @@
 Стоковые иллюстрации помечены на странице словом «Пример».
 
 - engine-check.jpg — https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/. Автор Anna Shvets. Pexels License (https://www.pexels.com/license/)
-- repair-garage.jpg — https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
-- wheel-service.jpg — https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/. Автор Andrea Piacquadio. Pexels License (https://www.pexels.com/license/)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-8470881.jpg — https://www.pexels.com/photo/man-repairing-broken-car-8470881/. Автор Anastasia Shuraeva. Pexels License (https://www.pexels.com/license/)
+- auto-13065692.jpg — https://www.pexels.com/photo/mechanic-working-with-car-engine-13065692/. Автор Daniel Andraski. Pexels License (https://www.pexels.com/license/)
+- auto-17600886.jpg — https://www.pexels.com/photo/mechanic-changing-car-wheel-17600886/. Автор Frans van Heerden. Pexels License (https://www.pexels.com/license/)
+- auto-8478233.jpg — https://www.pexels.com/photo/mechanic-fixing-a-car-8478233/. Автор Sergey Meshkov. Pexels License (https://www.pexels.com/license/)
+- auto-37821816.jpg — https://www.pexels.com/photo/close-up-of-car-tire-and-rim-in-black-and-white-37821816/. Автор Raphhill .Jpg. Pexels License (https://www.pexels.com/license/)

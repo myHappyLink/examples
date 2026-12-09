@@ -57,27 +57,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-front-side-in-soap-4876679/"
+      "alt": "Мойка кузова аппаратом высокого давления",
+      "caption": "Мойка кузова аппаратом высокого давления",
+      "source": "https://www.pexels.com/photo/male-driver-washing-car-with-power-washer-4876675/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
+      "alt": "Кузов в синем цвете",
+      "caption": "Кузов в синем цвете",
+      "source": "https://www.pexels.com/photo/blue-sports-car-6239334/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Мойка в боксе",
-      "caption": "Мойка в боксе",
-      "source": "https://www.pexels.com/photo/car-detailing-professional-at-work-in-garage-29504461/"
+      "alt": "Лобовое стекло из салона",
+      "caption": "Лобовое стекло из салона",
+      "source": "https://www.pexels.com/photo/water-droplets-on-a-car-windshield-10732660/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Мойка кузова",
+      "caption": "Мойка кузова",
+      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
     }
   ],
   "photoEstimate": false,

@@ -72,27 +72,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Автомобильная оптика",
-      "caption": "Автомобильная оптика",
-      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
+      "alt": "Передняя панель и дисплей",
+      "caption": "Передняя панель и дисплей",
+      "source": "https://www.pexels.com/photo/modern-car-interior-with-dashboard-display-37113873/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Подсветка центральной консоли",
+      "caption": "Подсветка центральной консоли",
+      "source": "https://www.pexels.com/photo/photograph-of-a-car-s-dashboard-5363870/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Автомобиль перед въездом в гараж",
+      "caption": "Автомобиль перед въездом в гараж",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-parked-next-to-garage-4885976/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Спортивные автомобили в студийном свете",
+      "caption": "Спортивные автомобили в студийном свете",
+      "source": "https://www.pexels.com/photo/modern-shiny-cars-on-black-surface-4157182/"
     }
   ],
   "photoEstimate": false,

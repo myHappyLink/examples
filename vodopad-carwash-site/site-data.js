@@ -56,21 +56,21 @@ window.SITE_DATA = {
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-front-side-in-soap-4876679/"
+      "alt": "Автомобиль с тёмными стёклами",
+      "caption": "Автомобиль с тёмными стёклами",
+      "source": "https://www.pexels.com/photo/sleek-black-car-with-tinted-windows-and-sporty-design-29807870/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
+      "alt": "Кожаный салон и боковое стекло",
+      "caption": "Кожаный салон и боковое стекло",
+      "source": "https://www.pexels.com/photo/photo-of-the-interior-of-a-car-10474803/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Мойка автомобиля в просторном боксе",
+      "caption": "Мойка автомобиля в просторном боксе",
+      "source": "https://www.pexels.com/photo/man-washing-car-at-night-in-garage-33529539/"
     }
   ],
   "photoEstimate": false,

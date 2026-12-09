@@ -45,25 +45,25 @@ window.SITE_DATA = {
       "src": "assets/images/gallery-1.jpg",
       "alt": "Мойка кузова",
       "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
-    },
-    {
-      "src": "assets/images/gallery-2.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
       "source": "https://www.pexels.com/photo/car-front-side-in-soap-4876679/"
     },
     {
+      "src": "assets/images/gallery-2.jpg",
+      "alt": "Полировка кузова",
+      "caption": "Полировка кузова",
+      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+    },
+    {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Мойка в боксе",
-      "caption": "Мойка в боксе",
-      "source": "https://www.pexels.com/photo/car-detailing-professional-at-work-in-garage-29504461/"
+      "alt": "Дверная панель и управление стёклами",
+      "caption": "Дверная панель и управление стёклами",
+      "source": "https://www.pexels.com/photo/close-up-of-car-door-interior-panel-35449175/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Мойка кузова",
+      "caption": "Мойка кузова",
+      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
     }
   ],
   "photoEstimate": false,

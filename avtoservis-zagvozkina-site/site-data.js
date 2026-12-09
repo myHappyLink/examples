@@ -64,27 +64,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
+      "alt": "Механик меняет колесо",
+      "caption": "Механик меняет колесо",
+      "source": "https://www.pexels.com/photo/mechanic-changing-car-wheel-17600886/"
+    },
+    {
+      "src": "assets/images/gallery-2.jpg",
       "alt": "Шиномонтаж",
       "caption": "Шиномонтаж",
       "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
     },
     {
-      "src": "assets/images/gallery-2.jpg",
-      "alt": "Диагностика автомобиля",
-      "caption": "Диагностика автомобиля",
-      "source": "https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/"
-    },
-    {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Обслуживание двигателя",
+      "caption": "Обслуживание двигателя",
+      "source": "https://www.pexels.com/photo/mechanic-fixing-a-car-8478233/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Окрашивание кузовной детали",
+      "caption": "Окрашивание кузовной детали",
+      "source": "https://www.pexels.com/photo/close-up-of-man-painting-car-details-14615263/"
     }
   ],
   "photoEstimate": false,

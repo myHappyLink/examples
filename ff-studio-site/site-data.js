@@ -79,27 +79,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Дверная панель и управление стёклами",
+      "caption": "Дверная панель и управление стёклами",
+      "source": "https://www.pexels.com/photo/close-up-of-car-door-interior-panel-35449175/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
+      "alt": "Штатная аудиосистема автомобиля",
+      "caption": "Штатная аудиосистема автомобиля",
+      "source": "https://www.pexels.com/photo/dashboard-with-car-radio-5347842/"
+    },
+    {
+      "src": "assets/images/gallery-3.jpg",
       "alt": "Салон автомобиля",
       "caption": "Салон автомобиля",
       "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
     },
     {
-      "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
-    },
-    {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Чистка сиденья",
+      "caption": "Чистка сиденья",
+      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
     }
   ],
   "photoEstimate": false,

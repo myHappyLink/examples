@@ -10,7 +10,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
-- wheel-service.jpg — https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/. Автор Andrea Piacquadio. Pexels License (https://www.pexels.com/license/)
-- engine-check.jpg — https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/. Автор Anna Shvets. Pexels License (https://www.pexels.com/license/)
 - repair-garage.jpg — https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
+- auto-17600886.jpg — https://www.pexels.com/photo/mechanic-changing-car-wheel-17600886/. Автор Frans van Heerden. Pexels License (https://www.pexels.com/license/)
+- auto-5276374.jpg — https://www.pexels.com/photo/mechanic-repairing-a-vehicle-5276374/. Автор Enis Yavuz. Pexels License (https://www.pexels.com/license/)
+- auto-29909538.jpg — https://www.pexels.com/photo/car-tire-maintenance-with-heat-gun-in-workshop-29909538/. Автор Kağan Karatay. Pexels License (https://www.pexels.com/license/)
+- auto-8478224.jpg — https://www.pexels.com/photo/person-wiping-windshield-using-yellow-towel-8478224/. Автор Sergey Meshkov. Pexels License (https://www.pexels.com/license/)
+- auto-15489247.jpg — https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)

@@ -10,7 +10,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- wash-garage.jpg — https://www.pexels.com/photo/car-detailing-professional-at-work-in-garage-29504461/. Автор Bulat843 🌙. Pexels License (https://www.pexels.com/license/)
-- wash-jet.jpg — https://www.pexels.com/photo/car-front-side-in-soap-4876679/. Автор Erik Mclean. Pexels License (https://www.pexels.com/license/)
-- wash-foam.jpg — https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/. Автор Jarne Aerts. Pexels License (https://www.pexels.com/license/)
-- seat-cleaning.jpg — https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-33529539.jpg — https://www.pexels.com/photo/man-washing-car-at-night-in-garage-33529539/. Автор Tahir Xəlfəquliyev. Pexels License (https://www.pexels.com/license/)
+- auto-17648445.jpg — https://www.pexels.com/photo/man-cleaning-car-windows-17648445/. Автор Bahar Ayan. Pexels License (https://www.pexels.com/license/)
+- auto-4876675.jpg — https://www.pexels.com/photo/male-driver-washing-car-with-power-washer-4876675/. Автор Erik Mclean. Pexels License (https://www.pexels.com/license/)
+- auto-33987748.jpg — https://www.pexels.com/photo/close-up-of-a-white-sports-car-headlight-at-night-33987748/. Автор Vladislav Lolenko. Pexels License (https://www.pexels.com/license/)
+- auto-10474803.jpg — https://www.pexels.com/photo/photo-of-the-interior-of-a-car-10474803/. Автор Alexander Pöllinger. Pexels License (https://www.pexels.com/license/)
+- auto-17356572.jpg — https://www.pexels.com/photo/close-up-of-a-red-car-covered-in-foam-17356572/. Автор Isaac Mitchell. Pexels License (https://www.pexels.com/license/)

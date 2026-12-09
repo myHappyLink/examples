@@ -50,27 +50,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Пена на красном кузове",
+      "caption": "Пена на красном кузове",
+      "source": "https://www.pexels.com/photo/close-up-of-a-red-car-covered-in-foam-17356572/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Автомобиль с тёмными стёклами",
+      "caption": "Автомобиль с тёмными стёклами",
+      "source": "https://www.pexels.com/photo/sleek-black-car-with-tinted-windows-and-sporty-design-29807870/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Полировка тёмного капота",
+      "caption": "Полировка тёмного капота",
+      "source": "https://www.pexels.com/photo/a-person-polishing-the-black-car-5233259/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Спортивные автомобили в студийном свете",
+      "caption": "Спортивные автомобили в студийном свете",
+      "source": "https://www.pexels.com/photo/modern-shiny-cars-on-black-surface-4157182/"
     }
   ],
   "photoEstimate": true,

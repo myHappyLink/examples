@@ -64,27 +64,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Передняя часть автомобиля на парковке",
+      "caption": "Передняя часть автомобиля на парковке",
+      "source": "https://www.pexels.com/photo/close-up-of-a-modern-sports-car-front-detail-at-night-28984537/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Автомобильная оптика",
-      "caption": "Автомобильная оптика",
-      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
+      "alt": "Штатная аудиосистема автомобиля",
+      "caption": "Штатная аудиосистема автомобиля",
+      "source": "https://www.pexels.com/photo/dashboard-with-car-radio-5347842/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Очистка лобового стекла",
+      "caption": "Очистка лобового стекла",
+      "source": "https://www.pexels.com/photo/a-man-wiping-a-car-windshield-8470257/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Ближний свет крупным планом",
+      "caption": "Ближний свет крупным планом",
+      "source": "https://www.pexels.com/photo/illuminated-car-headlight-in-close-up-shot-13265191/"
     }
   ],
   "photoEstimate": false,

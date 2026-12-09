@@ -17,8 +17,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- repair-garage.jpg — https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
+- auto-17992463.jpg — https://www.pexels.com/photo/car-body-in-factory-17992463/. Автор Vladan Rajkovic. Pexels License (https://www.pexels.com/license/)
+- auto-40649187.jpg — https://www.pexels.com/photo/auto-bodywork-spray-painting-in-workshop-40649187/. Автор Imtiaz Ahmed. Pexels License (https://www.pexels.com/license/)
+- auto-13954139.jpg — https://www.pexels.com/photo/close-up-shot-of-a-car-headlight-13954139/. Автор Andrei L. Pexels License (https://www.pexels.com/license/)
 - hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-33814735.jpg — https://www.pexels.com/photo/mechanic-working-on-car-in-auto-workshop-33814735/. Автор Renee Razumov. Pexels License (https://www.pexels.com/license/)
+- auto-37113873.jpg — https://www.pexels.com/photo/modern-car-interior-with-dashboard-display-37113873/. Автор Thang Nguyen. Pexels License (https://www.pexels.com/license/)

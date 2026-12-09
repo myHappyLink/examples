@@ -10,7 +10,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
-- wheel-service.jpg — https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/. Автор Andrea Piacquadio. Pexels License (https://www.pexels.com/license/)
-- engine-check.jpg — https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/. Автор Anna Shvets. Pexels License (https://www.pexels.com/license/)
-- repair-garage.jpg — https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
+- auto-32152042.jpg — https://www.pexels.com/photo/mechanic-performing-car-repair-under-vehicle-32152042/. Автор Azli Nawawi. Pexels License (https://www.pexels.com/license/)
+- auto-5276374.jpg — https://www.pexels.com/photo/mechanic-repairing-a-vehicle-5276374/. Автор Enis Yavuz. Pexels License (https://www.pexels.com/license/)
+- auto-40649187.jpg — https://www.pexels.com/photo/auto-bodywork-spray-painting-in-workshop-40649187/. Автор Imtiaz Ahmed. Pexels License (https://www.pexels.com/license/)
+- auto-9878869.jpg — https://www.pexels.com/photo/car-tire-and-rim-9878869/. Автор Alex. Pexels License (https://www.pexels.com/license/)
+- auto-29909538.jpg — https://www.pexels.com/photo/car-tire-maintenance-with-heat-gun-in-workshop-29909538/. Автор Kağan Karatay. Pexels License (https://www.pexels.com/license/)
+- headlight.jpg — https://www.pexels.com/photo/headlight-of-a-black-car-13811137/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)

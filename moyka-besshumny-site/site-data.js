@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
+      "alt": "Мойка автомобиля в просторном боксе",
+      "caption": "Мойка автомобиля в просторном боксе",
+      "source": "https://www.pexels.com/photo/man-washing-car-at-night-in-garage-33529539/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-front-side-in-soap-4876679/"
+      "alt": "Боковая панель и зеркало крупным планом",
+      "caption": "Боковая панель и зеркало крупным планом",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-glossy-sports-car-15169668/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Мойка в боксе",
-      "caption": "Мойка в боксе",
-      "source": "https://www.pexels.com/photo/car-detailing-professional-at-work-in-garage-29504461/"
+      "alt": "Коричневое кожаное сиденье",
+      "caption": "Коричневое кожаное сиденье",
+      "source": "https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seat-36722830/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Автомобиль в пене на мойке",
+      "caption": "Автомобиль в пене на мойке",
+      "source": "https://www.pexels.com/photo/car-washing-with-soap-and-pressure-washer-4876676/"
     }
   ],
   "photoEstimate": false,

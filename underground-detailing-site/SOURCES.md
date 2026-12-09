@@ -10,8 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
-- wax.jpg — https://www.pexels.com/photo/person-waxing-a-car-6026083/. Автор Orhun Rüzgar ÖZ. Pexels License (https://www.pexels.com/license/)
-- polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-10632432.jpg — https://www.pexels.com/photo/black-lexus-car-parked-on-the-garage-10632432/. Автор Omar Ramadan. Pexels License (https://www.pexels.com/license/)
+- auto-5233259.jpg — https://www.pexels.com/photo/a-person-polishing-the-black-car-5233259/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-33385778.jpg — https://www.pexels.com/photo/luxury-sports-car-headlight-close-up-at-night-33385778/. Автор Najm Shihabi. Pexels License (https://www.pexels.com/license/)
 - hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
+- auto-9957305.jpg — https://www.pexels.com/photo/close-up-of-a-car-s-window-9957305/. Автор Lina Sali. Pexels License (https://www.pexels.com/license/)
+- auto-31154218.jpg — https://www.pexels.com/photo/car-detailing-process-in-workshop-setting-31154218/. Автор Bulat843 🌙. Pexels License (https://www.pexels.com/license/)
+- auto-13265191.jpg — https://www.pexels.com/photo/illuminated-car-headlight-in-close-up-shot-13265191/. Автор Juan C. Palacios. Pexels License (https://www.pexels.com/license/)

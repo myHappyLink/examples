@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Автомобильная оптика",
-      "caption": "Автомобильная оптика",
-      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
-    },
-    {
-      "src": "assets/images/gallery-2.jpg",
       "alt": "Салон автомобиля",
       "caption": "Салон автомобиля",
       "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
     },
     {
+      "src": "assets/images/gallery-2.jpg",
+      "alt": "Штатная аудиосистема автомобиля",
+      "caption": "Штатная аудиосистема автомобиля",
+      "source": "https://www.pexels.com/photo/dashboard-with-car-radio-5347842/"
+    },
+    {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Дверная панель и управление стёклами",
+      "caption": "Дверная панель и управление стёклами",
+      "source": "https://www.pexels.com/photo/close-up-of-car-door-interior-panel-35449175/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Светодиодная фара крупным планом",
+      "caption": "Светодиодная фара крупным планом",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-headlight-close-up-at-night-33385778/"
     }
   ],
   "photoEstimate": false,

@@ -10,7 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
-- polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
+- auto-8478254.jpg — https://www.pexels.com/photo/a-man-working-on-a-car-8478254/. Автор Sergey Meshkov. Pexels License (https://www.pexels.com/license/)
+- auto-6870313.jpg — https://www.pexels.com/photo/mechanic-checking-the-engine-of-a-car-6870313/. Автор Gustavo Fring. Pexels License (https://www.pexels.com/license/)
+- auto-8986119.jpg — https://www.pexels.com/photo/mechanic-standing-under-a-car-on-a-car-lift-8986119/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
+- auto-3894037.jpg — https://www.pexels.com/photo/tire-and-rim-3894037/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- auto-8470881.jpg — https://www.pexels.com/photo/man-repairing-broken-car-8470881/. Автор Anastasia Shuraeva. Pexels License (https://www.pexels.com/license/)
+- auto-14667455.jpg — https://www.pexels.com/photo/close-up-shot-of-a-vehicle-tire-14667455/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
+- auto-13065692.jpg — https://www.pexels.com/photo/mechanic-working-with-car-engine-13065692/. Автор Daniel Andraski. Pexels License (https://www.pexels.com/license/)

@@ -10,7 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
 - polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-14667455.jpg — https://www.pexels.com/photo/close-up-shot-of-a-vehicle-tire-14667455/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
+- auto-18293868.jpg — https://www.pexels.com/photo/close-up-of-car-headlights-18293868/. Автор Volkan Zengin. Pexels License (https://www.pexels.com/license/)
+- auto-33987748.jpg — https://www.pexels.com/photo/close-up-of-a-white-sports-car-headlight-at-night-33987748/. Автор Vladislav Lolenko. Pexels License (https://www.pexels.com/license/)
+- auto-5233259.jpg — https://www.pexels.com/photo/a-person-polishing-the-black-car-5233259/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-13954139.jpg — https://www.pexels.com/photo/close-up-shot-of-a-car-headlight-13954139/. Автор Andrei L. Pexels License (https://www.pexels.com/license/)
+- blue-sport.jpg — https://www.pexels.com/photo/blue-sports-car-6239334/. Автор Tyler Clemmensen. Pexels License (https://www.pexels.com/license/)

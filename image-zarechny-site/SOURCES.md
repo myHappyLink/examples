@@ -14,7 +14,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- interior.jpg — https://www.pexels.com/photo/modern-car-in-black-interior-7290401/. Автор Mike Bird. Pexels License (https://www.pexels.com/license/)
-- headlight.jpg — https://www.pexels.com/photo/headlight-of-a-black-car-13811137/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
+- auto-5966908.jpg — https://www.pexels.com/photo/car-side-mirror-and-water-droplets-on-glass-window-5966908/. Автор cottonbro studio. Pexels License (https://www.pexels.com/license/)
+- auto-17785017.jpg — https://www.pexels.com/photo/closeup-of-a-car-wet-with-rain-drops-17785017/. Автор Trieu Kim Tran. Pexels License (https://www.pexels.com/license/)
+- auto-34453314.jpg — https://www.pexels.com/photo/modern-car-interior-with-advanced-dashboard-displays-34453314/. Автор Kostiantyn Zavhorodnii. Pexels License (https://www.pexels.com/license/)
+- auto-10732660.jpg — https://www.pexels.com/photo/water-droplets-on-a-car-windshield-10732660/. Автор Maria Firman. Pexels License (https://www.pexels.com/license/)
+- auto-4885976.jpg — https://www.pexels.com/photo/luxury-sports-car-parked-next-to-garage-4885976/. Автор Talal Hakim. Pexels License (https://www.pexels.com/license/)
+- auto-30674510.jpg — https://www.pexels.com/photo/close-up-reflection-on-black-sports-car-30674510/. Автор Quentin Martinez. Pexels License (https://www.pexels.com/license/)

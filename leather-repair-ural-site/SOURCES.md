@@ -14,7 +14,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- interior.jpg — https://www.pexels.com/photo/modern-car-in-black-interior-7290401/. Автор Mike Bird. Pexels License (https://www.pexels.com/license/)
-- seat-cleaning.jpg — https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-36722830.jpg — https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seat-36722830/. Автор Marcus Echo. Pexels License (https://www.pexels.com/license/)
+- auto-14667493.jpg — https://www.pexels.com/photo/leather-seats-in-a-modern-car-14667493/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
+- auto-34453314.jpg — https://www.pexels.com/photo/modern-car-interior-with-advanced-dashboard-displays-34453314/. Автор Kostiantyn Zavhorodnii. Pexels License (https://www.pexels.com/license/)
+- auto-12032743.jpg — https://www.pexels.com/photo/car-stereo-on-a-dashboard-12032743/. Автор Connor Scott McManus. Pexels License (https://www.pexels.com/license/)
+- auto-10620690.jpg — https://www.pexels.com/photo/a-side-mirror-of-a-car-10620690/. Автор Zeynep Aydın. Pexels License (https://www.pexels.com/license/)
+- auto-35149474.jpg — https://www.pexels.com/photo/car-polishing-process-in-a-workshop-35149474/. Автор Melih Can. Pexels License (https://www.pexels.com/license/)
+- auto-5981988.jpg — https://www.pexels.com/photo/close-up-of-modern-car-dashboard-5981988/. Автор Abdulwahab Alawadhi. Pexels License (https://www.pexels.com/license/)

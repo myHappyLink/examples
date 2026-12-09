@@ -57,27 +57,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Автомобиль на подъёмнике в боксе",
+      "caption": "Автомобиль на подъёмнике в боксе",
+      "source": "https://www.pexels.com/photo/car-on-a-lifter-inside-a-garage-8985514/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Работы с автомобилем в боксе",
+      "caption": "Работы с автомобилем в боксе",
+      "source": "https://www.pexels.com/photo/man-repairing-broken-car-8470881/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Легкосплавные диски в мастерской",
+      "caption": "Легкосплавные диски в мастерской",
+      "source": "https://www.pexels.com/photo/tire-and-rim-3894037/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Машинная полировка кузова",
+      "caption": "Машинная полировка кузова",
+      "source": "https://www.pexels.com/photo/car-polishing-process-in-a-workshop-35149474/"
     }
   ],
   "photoEstimate": false,

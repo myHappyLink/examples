@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Кокпит с цифровой приборной панелью",
+      "caption": "Кокпит с цифровой приборной панелью",
+      "source": "https://www.pexels.com/photo/modern-car-interior-with-advanced-dashboard-displays-34453314/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Автомобильная оптика",
-      "caption": "Автомобильная оптика",
-      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
+      "alt": "Лобовое стекло из салона",
+      "caption": "Лобовое стекло из салона",
+      "source": "https://www.pexels.com/photo/water-droplets-on-a-car-windshield-10732660/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Автомобиль перед въездом в гараж",
+      "caption": "Автомобиль перед въездом в гараж",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-parked-next-to-garage-4885976/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Отражения на тёмном кузове",
+      "caption": "Отражения на тёмном кузове",
+      "source": "https://www.pexels.com/photo/close-up-reflection-on-black-sports-car-30674510/"
     }
   ],
   "photoEstimate": false,

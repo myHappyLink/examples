@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Боковое зеркало и дверь",
+      "caption": "Боковое зеркало и дверь",
+      "source": "https://www.pexels.com/photo/a-side-mirror-of-a-car-10620690/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Чистка сиденья",
+      "caption": "Чистка сиденья",
+      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Кузов в синем цвете",
+      "caption": "Кузов в синем цвете",
+      "source": "https://www.pexels.com/photo/blue-sports-car-6239334/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Автомобиль с включённой оптикой",
+      "caption": "Автомобиль с включённой оптикой",
+      "source": "https://www.pexels.com/photo/sleek-sports-car-with-illuminated-headlights-40426748/"
     }
   ],
   "photoEstimate": true,

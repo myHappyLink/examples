@@ -57,27 +57,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Спортивные автомобили в студийном свете",
+      "caption": "Спортивные автомобили в студийном свете",
+      "source": "https://www.pexels.com/photo/modern-shiny-cars-on-black-surface-4157182/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Автомобильная оптика",
-      "caption": "Автомобильная оптика",
-      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
+      "alt": "Боковая панель и зеркало крупным планом",
+      "caption": "Боковая панель и зеркало крупным планом",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-glossy-sports-car-15169668/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Боковое стекло автомобиля",
+      "caption": "Боковое стекло автомобиля",
+      "source": "https://www.pexels.com/photo/close-up-of-a-car-s-window-9957305/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Фара и линия капота",
+      "caption": "Фара и линия капота",
+      "source": "https://www.pexels.com/photo/close-up-of-car-headlights-18293868/"
     }
   ],
   "photoEstimate": true,

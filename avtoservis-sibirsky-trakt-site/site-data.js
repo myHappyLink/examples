@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Машинная полировка кузова",
+      "caption": "Машинная полировка кузова",
+      "source": "https://www.pexels.com/photo/car-polishing-process-in-a-workshop-35149474/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
-    },
-    {
-      "src": "assets/images/gallery-3.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
-    },
-    {
-      "src": "assets/images/gallery-4.jpg",
       "alt": "Линии кузова",
       "caption": "Линии кузова",
       "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+    },
+    {
+      "src": "assets/images/gallery-3.jpg",
+      "alt": "Автомобильное колесо крупным планом",
+      "caption": "Автомобильное колесо крупным планом",
+      "source": "https://www.pexels.com/photo/car-tire-and-rim-9878869/"
+    },
+    {
+      "src": "assets/images/gallery-4.jpg",
+      "alt": "Передняя панель и дисплей",
+      "caption": "Передняя панель и дисплей",
+      "source": "https://www.pexels.com/photo/modern-car-interior-with-dashboard-display-37113873/"
     }
   ],
   "photoEstimate": true,

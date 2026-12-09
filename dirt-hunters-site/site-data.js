@@ -50,27 +50,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-front-side-in-soap-4876679/"
+      "alt": "Средства для мойки и полировки",
+      "caption": "Средства для мойки и полировки",
+      "source": "https://www.pexels.com/photo/organized-car-cleaning-and-polishing-supplies-display-35871082/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
+      "alt": "Ближний свет крупным планом",
+      "caption": "Ближний свет крупным планом",
+      "source": "https://www.pexels.com/photo/illuminated-car-headlight-in-close-up-shot-13265191/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Мойка в боксе",
-      "caption": "Мойка в боксе",
-      "source": "https://www.pexels.com/photo/car-detailing-professional-at-work-in-garage-29504461/"
+      "alt": "Автомагнитола на центральной панели",
+      "caption": "Автомагнитола на центральной панели",
+      "source": "https://www.pexels.com/photo/car-stereo-on-a-dashboard-12032743/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Чистка стекла автомобиля",
+      "caption": "Чистка стекла автомобиля",
+      "source": "https://www.pexels.com/photo/man-cleaning-car-windows-17648445/"
     }
   ],
   "photoEstimate": false,

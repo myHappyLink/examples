@@ -78,27 +78,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Диагностика автомобиля",
-      "caption": "Диагностика автомобиля",
-      "source": "https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/"
+      "alt": "Работа с шиной в мастерской",
+      "caption": "Работа с шиной в мастерской",
+      "source": "https://www.pexels.com/photo/person-holding-a-tire-5260115/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Легкосплавные диски в мастерской",
+      "caption": "Легкосплавные диски в мастерской",
+      "source": "https://www.pexels.com/photo/tire-and-rim-3894037/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Автомобиль в сервисном боксе",
+      "caption": "Автомобиль в сервисном боксе",
+      "source": "https://www.pexels.com/photo/mechanic-working-on-car-in-auto-workshop-33814735/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Уход за кузовом",
+      "caption": "Уход за кузовом",
+      "source": "https://www.pexels.com/photo/person-waxing-a-car-6026083/"
     }
   ],
   "photoEstimate": false,

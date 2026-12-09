@@ -57,27 +57,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Работа под автомобилем на подъёмнике",
+      "caption": "Работа под автомобилем на подъёмнике",
+      "source": "https://www.pexels.com/photo/mechanic-standing-under-a-car-on-a-car-lift-8986119/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Легкосплавные диски в мастерской",
+      "caption": "Легкосплавные диски в мастерской",
+      "source": "https://www.pexels.com/photo/tire-and-rim-3894037/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Работы с автомобилем в боксе",
+      "caption": "Работы с автомобилем в боксе",
+      "source": "https://www.pexels.com/photo/man-repairing-broken-car-8470881/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Колесо белого автомобиля",
+      "caption": "Колесо белого автомобиля",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-a-vehicle-tire-14667455/"
     }
   ],
   "photoEstimate": true,

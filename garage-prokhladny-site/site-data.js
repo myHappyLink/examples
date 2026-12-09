@@ -71,27 +71,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Подготовка кузова в покрасочном боксе",
+      "caption": "Подготовка кузова в покрасочном боксе",
+      "source": "https://www.pexels.com/photo/auto-bodywork-spray-painting-in-workshop-40649187/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Диагностика автомобиля",
-      "caption": "Диагностика автомобиля",
-      "source": "https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/"
+      "alt": "Автомобильное колесо крупным планом",
+      "caption": "Автомобильное колесо крупным планом",
+      "source": "https://www.pexels.com/photo/car-tire-and-rim-9878869/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Работа с колесом в мастерской",
+      "caption": "Работа с колесом в мастерской",
+      "source": "https://www.pexels.com/photo/car-tire-maintenance-with-heat-gun-in-workshop-29909538/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Автомобильная оптика",
+      "caption": "Автомобильная оптика",
+      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
     }
   ],
   "photoEstimate": false,

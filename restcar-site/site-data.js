@@ -57,27 +57,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Автомобильная оптика",
-      "caption": "Автомобильная оптика",
-      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
+      "alt": "Вид через боковое стекло",
+      "caption": "Вид через боковое стекло",
+      "source": "https://www.pexels.com/photo/car-side-mirror-and-water-droplets-on-glass-window-5966908/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Салон с коричневой отделкой",
+      "caption": "Салон с коричневой отделкой",
+      "source": "https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seats-32725850/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Уход за нижней кромкой ветрового стекла",
+      "caption": "Уход за нижней кромкой ветрового стекла",
+      "source": "https://www.pexels.com/photo/person-wiping-windshield-using-yellow-towel-8478224/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Автомобиль с включённой оптикой",
+      "caption": "Автомобиль с включённой оптикой",
+      "source": "https://www.pexels.com/photo/sleek-sports-car-with-illuminated-headlights-40426748/"
     }
   ],
   "photoEstimate": false,

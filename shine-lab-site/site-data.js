@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Мойка в боксе",
-      "caption": "Мойка в боксе",
-      "source": "https://www.pexels.com/photo/car-detailing-professional-at-work-in-garage-29504461/"
+      "alt": "Мойка высоким давлением в боксе",
+      "caption": "Мойка высоким давлением в боксе",
+      "source": "https://www.pexels.com/photo/car-wash-with-high-pressure-hose-in-garage-28571824/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-front-side-in-soap-4876679/"
+      "alt": "Уход за кузовом",
+      "caption": "Уход за кузовом",
+      "source": "https://www.pexels.com/photo/person-waxing-a-car-6026083/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-covered-in-foam-in-a-car-wash-5693659/"
+      "alt": "Кокпит с цифровой приборной панелью",
+      "caption": "Кокпит с цифровой приборной панелью",
+      "source": "https://www.pexels.com/photo/modern-car-interior-with-advanced-dashboard-displays-34453314/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Мойка серебристого автомобиля",
+      "caption": "Мойка серебристого автомобиля",
+      "source": "https://www.pexels.com/photo/man-washing-silver-car-at-indoor-car-wash-33529540/"
     }
   ],
   "photoEstimate": false,

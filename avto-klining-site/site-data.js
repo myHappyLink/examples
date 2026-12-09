@@ -51,27 +51,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Мойка в боксе",
-      "caption": "Мойка в боксе",
-      "source": "https://www.pexels.com/photo/car-detailing-professional-at-work-in-garage-29504461/"
+      "alt": "Мойка серебристого автомобиля",
+      "caption": "Мойка серебристого автомобиля",
+      "source": "https://www.pexels.com/photo/man-washing-silver-car-at-indoor-car-wash-33529540/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Мойка кузова",
-      "caption": "Мойка кузова",
-      "source": "https://www.pexels.com/photo/car-front-side-in-soap-4876679/"
+      "alt": "Мастер у кузова автомобиля",
+      "caption": "Мастер у кузова автомобиля",
+      "source": "https://www.pexels.com/photo/a-man-polishing-a-car-20042054/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Нанесение пены на кузов",
+      "caption": "Нанесение пены на кузов",
+      "source": "https://www.pexels.com/photo/a-woman-in-a-black-sweater-spraying-soap-on-a-car-6873089/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Кожаные сиденья переднего ряда",
+      "caption": "Кожаные сиденья переднего ряда",
+      "source": "https://www.pexels.com/photo/leather-seats-in-a-modern-car-14667493/"
     }
   ],
   "photoEstimate": false,

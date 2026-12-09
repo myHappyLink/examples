@@ -57,27 +57,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Работа с шиной в мастерской",
+      "caption": "Работа с шиной в мастерской",
+      "source": "https://www.pexels.com/photo/person-holding-a-tire-5260115/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Диагностика автомобиля",
+      "caption": "Диагностика автомобиля",
+      "source": "https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Автомобильное колесо крупным планом",
+      "caption": "Автомобильное колесо крупным планом",
+      "source": "https://www.pexels.com/photo/car-tire-and-rim-9878869/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Спортивные автомобили в студийном свете",
+      "caption": "Спортивные автомобили в студийном свете",
+      "source": "https://www.pexels.com/photo/modern-shiny-cars-on-black-surface-4157182/"
     }
   ],
   "photoEstimate": false,

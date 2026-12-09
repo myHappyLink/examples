@@ -36,27 +36,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Работа с кузовом в детейлинг-боксе",
+      "caption": "Работа с кузовом в детейлинг-боксе",
+      "source": "https://www.pexels.com/photo/car-detailing-process-in-workshop-setting-31154218/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Фара белого спортивного автомобиля",
+      "caption": "Фара белого спортивного автомобиля",
+      "source": "https://www.pexels.com/photo/close-up-of-a-white-sports-car-headlight-at-night-33987748/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Уход за кузовом",
-      "caption": "Уход за кузовом",
-      "source": "https://www.pexels.com/photo/person-waxing-a-car-6026083/"
+      "alt": "Кожаная обивка двери и динамик",
+      "caption": "Кожаная обивка двери и динамик",
+      "source": "https://www.pexels.com/photo/brown-leather-car-door-interior-4185937/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Полировка кузова",
+      "caption": "Полировка кузова",
+      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
     }
   ],
   "photoEstimate": true,

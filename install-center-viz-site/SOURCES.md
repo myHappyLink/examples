@@ -14,7 +14,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- seat-cleaning.jpg — https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- interior.jpg — https://www.pexels.com/photo/modern-car-in-black-interior-7290401/. Автор Mike Bird. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-5363870.jpg — https://www.pexels.com/photo/photograph-of-a-car-s-dashboard-5363870/. Автор Bonaventure Fernandez. Pexels License (https://www.pexels.com/license/)
+- auto-9957305.jpg — https://www.pexels.com/photo/close-up-of-a-car-s-window-9957305/. Автор Lina Sali. Pexels License (https://www.pexels.com/license/)
+- auto-35449175.jpg — https://www.pexels.com/photo/close-up-of-car-door-interior-panel-35449175/. Автор Ivett M. Pexels License (https://www.pexels.com/license/)
+- auto-36722830.jpg — https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seat-36722830/. Автор Marcus Echo. Pexels License (https://www.pexels.com/license/)
+- auto-8470257.jpg — https://www.pexels.com/photo/a-man-wiping-a-car-windshield-8470257/. Автор Anastasia Shuraeva. Pexels License (https://www.pexels.com/license/)
+- auto-11500967.jpg — https://www.pexels.com/photo/black-car-parked-with-lights-on-11500967/. Автор Ibrahim Bilgin. Pexels License (https://www.pexels.com/license/)

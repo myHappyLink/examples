@@ -36,27 +36,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Уход за кузовом",
-      "caption": "Уход за кузовом",
-      "source": "https://www.pexels.com/photo/person-waxing-a-car-6026083/"
+      "alt": "Красный автомобиль в гараже",
+      "caption": "Красный автомобиль в гараже",
+      "source": "https://www.pexels.com/photo/shiny-sport-car-in-garage-on-daylight-4732664/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Автомобиль перед въездом в гараж",
+      "caption": "Автомобиль перед въездом в гараж",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-parked-next-to-garage-4885976/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Салон с коричневой отделкой",
+      "caption": "Салон с коричневой отделкой",
+      "source": "https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seats-32725850/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Автомобиль в освещённом гараже",
+      "caption": "Автомобиль в освещённом гараже",
+      "source": "https://www.pexels.com/photo/black-lexus-car-parked-on-the-garage-10632432/"
     }
   ],
   "photoEstimate": true,

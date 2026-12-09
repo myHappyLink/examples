@@ -10,7 +10,9 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- interior.jpg — https://www.pexels.com/photo/modern-car-in-black-interior-7290401/. Автор Mike Bird. Pexels License (https://www.pexels.com/license/)
-- headlight.jpg — https://www.pexels.com/photo/headlight-of-a-black-car-13811137/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
+- auto-17785017.jpg — https://www.pexels.com/photo/closeup-of-a-car-wet-with-rain-drops-17785017/. Автор Trieu Kim Tran. Pexels License (https://www.pexels.com/license/)
+- auto-29807870.jpg — https://www.pexels.com/photo/sleek-black-car-with-tinted-windows-and-sporty-design-29807870/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
+- auto-29755711.jpg — https://www.pexels.com/photo/sleek-modern-sports-car-with-reflective-black-finish-29755711/. Автор Mert Çelik. Pexels License (https://www.pexels.com/license/)
+- seat-cleaning.jpg — https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-10474803.jpg — https://www.pexels.com/photo/photo-of-the-interior-of-a-car-10474803/. Автор Alexander Pöllinger. Pexels License (https://www.pexels.com/license/)
+- auto-30674510.jpg — https://www.pexels.com/photo/close-up-reflection-on-black-sports-car-30674510/. Автор Quentin Martinez. Pexels License (https://www.pexels.com/license/)

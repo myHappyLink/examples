@@ -71,27 +71,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Автомобиль на сервисном подъёмнике",
+      "caption": "Автомобиль на сервисном подъёмнике",
+      "source": "https://www.pexels.com/photo/mechanic-working-under-car-in-repair-shop-32152037/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Диагностика автомобиля",
-      "caption": "Диагностика автомобиля",
-      "source": "https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/"
+      "alt": "Комплект шин и диск",
+      "caption": "Комплект шин и диск",
+      "source": "https://www.pexels.com/photo/stack-of-car-tires-with-alloy-wheel-indoors-34357281/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Механик осматривает мотор",
+      "caption": "Механик осматривает мотор",
+      "source": "https://www.pexels.com/photo/mechanic-checking-the-engine-of-a-car-6870313/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Кузов и колёса спортивного автомобиля",
+      "caption": "Кузов и колёса спортивного автомобиля",
+      "source": "https://www.pexels.com/photo/luxury-sports-car-in-indoor-garage-setting-28467923/"
     }
   ],
   "photoEstimate": false,

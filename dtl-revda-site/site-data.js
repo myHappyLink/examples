@@ -36,27 +36,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
-    },
-    {
-      "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
-    },
-    {
-      "src": "assets/images/gallery-3.jpg",
       "alt": "Уход за кузовом",
       "caption": "Уход за кузовом",
       "source": "https://www.pexels.com/photo/person-waxing-a-car-6026083/"
     },
     {
+      "src": "assets/images/gallery-2.jpg",
+      "alt": "Полировка боковой панели",
+      "caption": "Полировка боковой панели",
+      "source": "https://www.pexels.com/photo/man-polishing-a-car-14908957/"
+    },
+    {
+      "src": "assets/images/gallery-3.jpg",
+      "alt": "Приборная панель крупным планом",
+      "caption": "Приборная панель крупным планом",
+      "source": "https://www.pexels.com/photo/close-up-of-modern-car-dashboard-5981988/"
+    },
+    {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Автомобиль с тёмными стёклами",
+      "caption": "Автомобиль с тёмными стёклами",
+      "source": "https://www.pexels.com/photo/sleek-black-car-with-tinted-windows-and-sporty-design-29807870/"
     }
   ],
   "photoEstimate": true,

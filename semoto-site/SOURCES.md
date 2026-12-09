@@ -10,7 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- interior.jpg — https://www.pexels.com/photo/modern-car-in-black-interior-7290401/. Автор Mike Bird. Pexels License (https://www.pexels.com/license/)
+- auto-33385778.jpg — https://www.pexels.com/photo/luxury-sports-car-headlight-close-up-at-night-33385778/. Автор Najm Shihabi. Pexels License (https://www.pexels.com/license/)
+- auto-13954139.jpg — https://www.pexels.com/photo/close-up-shot-of-a-car-headlight-13954139/. Автор Andrei L. Pexels License (https://www.pexels.com/license/)
+- auto-30674510.jpg — https://www.pexels.com/photo/close-up-reflection-on-black-sports-car-30674510/. Автор Quentin Martinez. Pexels License (https://www.pexels.com/license/)
+- auto-29755711.jpg — https://www.pexels.com/photo/sleek-modern-sports-car-with-reflective-black-finish-29755711/. Автор Mert Çelik. Pexels License (https://www.pexels.com/license/)
+- auto-5363870.jpg — https://www.pexels.com/photo/photograph-of-a-car-s-dashboard-5363870/. Автор Bonaventure Fernandez. Pexels License (https://www.pexels.com/license/)
+- auto-40426748.jpg — https://www.pexels.com/photo/sleek-sports-car-with-illuminated-headlights-40426748/. Автор FBO Media. Pexels License (https://www.pexels.com/license/)
 - headlight.jpg — https://www.pexels.com/photo/headlight-of-a-black-car-13811137/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)

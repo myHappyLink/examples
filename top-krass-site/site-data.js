@@ -50,27 +50,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Автомобиль в сервисном боксе",
+      "caption": "Автомобиль в сервисном боксе",
+      "source": "https://www.pexels.com/photo/mechanic-working-on-car-in-auto-workshop-33814735/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Работа с кузовом в детейлинг-боксе",
+      "caption": "Работа с кузовом в детейлинг-боксе",
+      "source": "https://www.pexels.com/photo/car-detailing-process-in-workshop-setting-31154218/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Диск и шина крупным планом",
+      "caption": "Диск и шина крупным планом",
+      "source": "https://www.pexels.com/photo/close-up-of-car-tire-and-rim-in-black-and-white-37821816/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Автомобильная оптика",
+      "caption": "Автомобильная оптика",
+      "source": "https://www.pexels.com/photo/headlight-of-a-black-car-13811137/"
     }
   ],
   "photoEstimate": true,

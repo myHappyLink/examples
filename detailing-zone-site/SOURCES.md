@@ -14,7 +14,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
+- auto-4157182.jpg — https://www.pexels.com/photo/modern-shiny-cars-on-black-surface-4157182/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- auto-40426748.jpg — https://www.pexels.com/photo/sleek-sports-car-with-illuminated-headlights-40426748/. Автор FBO Media. Pexels License (https://www.pexels.com/license/)
+- auto-18293868.jpg — https://www.pexels.com/photo/close-up-of-car-headlights-18293868/. Автор Volkan Zengin. Pexels License (https://www.pexels.com/license/)
 - polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- wax.jpg — https://www.pexels.com/photo/person-waxing-a-car-6026083/. Автор Orhun Rüzgar ÖZ. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
+- auto-12032743.jpg — https://www.pexels.com/photo/car-stereo-on-a-dashboard-12032743/. Автор Connor Scott McManus. Pexels License (https://www.pexels.com/license/)
+- auto-11500967.jpg — https://www.pexels.com/photo/black-car-parked-with-lights-on-11500967/. Автор Ibrahim Bilgin. Pexels License (https://www.pexels.com/license/)
+- auto-6369305.jpg — https://www.pexels.com/photo/man-hand-cleaning-car-windows-6369305/. Автор Julia Avamotive. Pexels License (https://www.pexels.com/license/)

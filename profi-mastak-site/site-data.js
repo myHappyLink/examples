@@ -63,21 +63,21 @@ window.SITE_DATA = {
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Диагностика автомобиля",
-      "caption": "Диагностика автомобиля",
-      "source": "https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/"
+      "alt": "Автомобиль на подъёмнике в боксе",
+      "caption": "Автомобиль на подъёмнике в боксе",
+      "source": "https://www.pexels.com/photo/car-on-a-lifter-inside-a-garage-8985514/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Механик у рабочего стола в сервисе",
+      "caption": "Механик у рабочего стола в сервисе",
+      "source": "https://www.pexels.com/photo/auto-mechanic-standing-beside-a-car-10490600/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Полировка боковой панели",
+      "caption": "Полировка боковой панели",
+      "source": "https://www.pexels.com/photo/man-polishing-a-car-14908957/"
     }
   ],
   "photoEstimate": false,

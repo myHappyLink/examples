@@ -10,7 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-40649187.jpg — https://www.pexels.com/photo/auto-bodywork-spray-painting-in-workshop-40649187/. Автор Imtiaz Ahmed. Pexels License (https://www.pexels.com/license/)
+- auto-15489247.jpg — https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- auto-33814735.jpg — https://www.pexels.com/photo/mechanic-working-on-car-in-auto-workshop-33814735/. Автор Renee Razumov. Pexels License (https://www.pexels.com/license/)
+- auto-31154218.jpg — https://www.pexels.com/photo/car-detailing-process-in-workshop-setting-31154218/. Автор Bulat843 🌙. Pexels License (https://www.pexels.com/license/)
+- auto-37821816.jpg — https://www.pexels.com/photo/close-up-of-car-tire-and-rim-in-black-and-white-37821816/. Автор Raphhill .Jpg. Pexels License (https://www.pexels.com/license/)
+- headlight.jpg — https://www.pexels.com/photo/headlight-of-a-black-car-13811137/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
+- auto-14908957.jpg — https://www.pexels.com/photo/man-polishing-a-car-14908957/. Автор Geancarlo Peruzzolo. Pexels License (https://www.pexels.com/license/)

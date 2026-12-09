@@ -64,27 +64,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Шиномонтаж",
-      "caption": "Шиномонтаж",
-      "source": "https://www.pexels.com/photo/serious-car-mechanic-pumping-up-car-wheel-in-modern-service-garage-3807695/"
+      "alt": "Осмотр ходовой части на подъёмнике",
+      "caption": "Осмотр ходовой части на подъёмнике",
+      "source": "https://www.pexels.com/photo/mechanic-repairing-a-vehicle-5276374/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Диагностика автомобиля",
-      "caption": "Диагностика автомобиля",
-      "source": "https://www.pexels.com/photo/an-auto-mechanic-checking-the-engine-of-a-car-4315570/"
+      "alt": "Работа с колесом в мастерской",
+      "caption": "Работа с колесом в мастерской",
+      "source": "https://www.pexels.com/photo/car-tire-maintenance-with-heat-gun-in-workshop-29909538/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Работы в автосервисе",
-      "caption": "Работы в автосервисе",
-      "source": "https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/"
+      "alt": "Уход за нижней кромкой ветрового стекла",
+      "caption": "Уход за нижней кромкой ветрового стекла",
+      "source": "https://www.pexels.com/photo/person-wiping-windshield-using-yellow-towel-8478224/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Инструменты и детали в мастерской",
+      "caption": "Инструменты и детали в мастерской",
+      "source": "https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/"
     }
   ],
   "photoEstimate": false,

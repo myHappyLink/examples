@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Передняя оптика и бампер",
+      "caption": "Передняя оптика и бампер",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-a-car-headlight-13954139/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Тёмный автомобиль в крытом паркинге",
+      "caption": "Тёмный автомобиль в крытом паркинге",
+      "source": "https://www.pexels.com/photo/black-car-parked-with-lights-on-11500967/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Приборная панель крупным планом",
+      "caption": "Приборная панель крупным планом",
+      "source": "https://www.pexels.com/photo/close-up-of-modern-car-dashboard-5981988/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Мастер у кузова автомобиля",
+      "caption": "Мастер у кузова автомобиля",
+      "source": "https://www.pexels.com/photo/a-man-polishing-a-car-20042054/"
     }
   ],
   "photoEstimate": false,

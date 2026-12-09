@@ -10,8 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- repair-garage.jpg — https://www.pexels.com/photo/a-mechanic-fixing-a-car-engine-8985456/. Автор Artem Podrez. Pexels License (https://www.pexels.com/license/)
-- polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-15489247.jpg — https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- auto-4732664.jpg — https://www.pexels.com/photo/shiny-sport-car-in-garage-on-daylight-4732664/. Автор Erik Mclean. Pexels License (https://www.pexels.com/license/)
+- auto-10632432.jpg — https://www.pexels.com/photo/black-lexus-car-parked-on-the-garage-10632432/. Автор Omar Ramadan. Pexels License (https://www.pexels.com/license/)
+- auto-17785017.jpg — https://www.pexels.com/photo/closeup-of-a-car-wet-with-rain-drops-17785017/. Автор Trieu Kim Tran. Pexels License (https://www.pexels.com/license/)
+- auto-4157182.jpg — https://www.pexels.com/photo/modern-shiny-cars-on-black-surface-4157182/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- auto-34453314.jpg — https://www.pexels.com/photo/modern-car-interior-with-advanced-dashboard-displays-34453314/. Автор Kostiantyn Zavhorodnii. Pexels License (https://www.pexels.com/license/)
+- auto-10620690.jpg — https://www.pexels.com/photo/a-side-mirror-of-a-car-10620690/. Автор Zeynep Aydın. Pexels License (https://www.pexels.com/license/)

@@ -43,21 +43,21 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/"
+      "alt": "Блики на глянцевой панели",
+      "caption": "Блики на глянцевой панели",
+      "source": "https://www.pexels.com/photo/sleek-modern-sports-car-with-reflective-black-finish-29755711/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Полировка кузова",
-      "caption": "Полировка кузова",
-      "source": "https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/"
+      "alt": "Салон с коричневой отделкой",
+      "caption": "Салон с коричневой отделкой",
+      "source": "https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seats-32725850/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Уход за кузовом",
-      "caption": "Уход за кузовом",
-      "source": "https://www.pexels.com/photo/person-waxing-a-car-6026083/"
+      "alt": "Кожаные сиденья переднего ряда",
+      "caption": "Кожаные сиденья переднего ряда",
+      "source": "https://www.pexels.com/photo/leather-seats-in-a-modern-car-14667493/"
     },
     {
       "src": "assets/images/gallery-4.jpg",

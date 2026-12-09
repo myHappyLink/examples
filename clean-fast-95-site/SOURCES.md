@@ -11,6 +11,9 @@
 Стоковые иллюстрации помечены на странице словом «Пример».
 
 - seat-cleaning.jpg — https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-5981988.jpg — https://www.pexels.com/photo/close-up-of-modern-car-dashboard-5981988/. Автор Abdulwahab Alawadhi. Pexels License (https://www.pexels.com/license/)
+- auto-35449175.jpg — https://www.pexels.com/photo/close-up-of-car-door-interior-panel-35449175/. Автор Ivett M. Pexels License (https://www.pexels.com/license/)
+- auto-10732660.jpg — https://www.pexels.com/photo/water-droplets-on-a-car-windshield-10732660/. Автор Maria Firman. Pexels License (https://www.pexels.com/license/)
+- auto-8478224.jpg — https://www.pexels.com/photo/person-wiping-windshield-using-yellow-towel-8478224/. Автор Sergey Meshkov. Pexels License (https://www.pexels.com/license/)
+- blue-sport.jpg — https://www.pexels.com/photo/blue-sports-car-6239334/. Автор Tyler Clemmensen. Pexels License (https://www.pexels.com/license/)
 - interior.jpg — https://www.pexels.com/photo/modern-car-in-black-interior-7290401/. Автор Mike Bird. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)

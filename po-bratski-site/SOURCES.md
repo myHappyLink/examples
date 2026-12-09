@@ -10,7 +10,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- wax.jpg — https://www.pexels.com/photo/person-waxing-a-car-6026083/. Автор Orhun Rüzgar ÖZ. Pexels License (https://www.pexels.com/license/)
-- polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
+- auto-11500967.jpg — https://www.pexels.com/photo/black-car-parked-with-lights-on-11500967/. Автор Ibrahim Bilgin. Pexels License (https://www.pexels.com/license/)
+- auto-30674510.jpg — https://www.pexels.com/photo/close-up-reflection-on-black-sports-car-30674510/. Автор Quentin Martinez. Pexels License (https://www.pexels.com/license/)
+- auto-4732664.jpg — https://www.pexels.com/photo/shiny-sport-car-in-garage-on-daylight-4732664/. Автор Erik Mclean. Pexels License (https://www.pexels.com/license/)
+- auto-4885976.jpg — https://www.pexels.com/photo/luxury-sports-car-parked-next-to-garage-4885976/. Автор Talal Hakim. Pexels License (https://www.pexels.com/license/)
+- auto-32725850.jpg — https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seats-32725850/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
+- auto-10632432.jpg — https://www.pexels.com/photo/black-lexus-car-parked-on-the-garage-10632432/. Автор Omar Ramadan. Pexels License (https://www.pexels.com/license/)
+- auto-29755711.jpg — https://www.pexels.com/photo/sleek-modern-sports-car-with-reflective-black-finish-29755711/. Автор Mert Çelik. Pexels License (https://www.pexels.com/license/)

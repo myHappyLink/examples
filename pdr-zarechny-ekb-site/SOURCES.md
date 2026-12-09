@@ -15,7 +15,10 @@
 
 Стоковые иллюстрации помечены на странице словом «Пример».
 
-- polishing-white.jpg — https://www.pexels.com/photo/a-person-polishing-the-white-car-5233279/. Автор Khunkorn Laowisit. Pexels License (https://www.pexels.com/license/)
-- hero-dark.jpg — https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs. Автор Martin Katler. Unsplash License (https://unsplash.com/license)
-- polishing-dark.jpg — https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/. Автор Dextar Studio. Pexels License (https://www.pexels.com/license/)
-- hero-bmw.jpg — https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA. Автор Rana Singh. Unsplash License (https://unsplash.com/license)
+- auto-30674510.jpg — https://www.pexels.com/photo/close-up-reflection-on-black-sports-car-30674510/. Автор Quentin Martinez. Pexels License (https://www.pexels.com/license/)
+- auto-40649187.jpg — https://www.pexels.com/photo/auto-bodywork-spray-painting-in-workshop-40649187/. Автор Imtiaz Ahmed. Pexels License (https://www.pexels.com/license/)
+- auto-17356572.jpg — https://www.pexels.com/photo/close-up-of-a-red-car-covered-in-foam-17356572/. Автор Isaac Mitchell. Pexels License (https://www.pexels.com/license/)
+- wax.jpg — https://www.pexels.com/photo/person-waxing-a-car-6026083/. Автор Orhun Rüzgar ÖZ. Pexels License (https://www.pexels.com/license/)
+- auto-15489247.jpg — https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/. Автор Jae Park. Pexels License (https://www.pexels.com/license/)
+- headlight.jpg — https://www.pexels.com/photo/headlight-of-a-black-car-13811137/. Автор Luke Miller. Pexels License (https://www.pexels.com/license/)
+- auto-17992463.jpg — https://www.pexels.com/photo/car-body-in-factory-17992463/. Автор Vladan Rajkovic. Pexels License (https://www.pexels.com/license/)

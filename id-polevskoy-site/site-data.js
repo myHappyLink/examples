@@ -43,27 +43,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Коричневое кожаное сиденье",
+      "caption": "Коричневое кожаное сиденье",
+      "source": "https://www.pexels.com/photo/vintage-car-interior-with-brown-leather-seat-36722830/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Вид через боковое стекло",
+      "caption": "Вид через боковое стекло",
+      "source": "https://www.pexels.com/photo/car-side-mirror-and-water-droplets-on-glass-window-5966908/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Очистка лобового стекла",
+      "caption": "Очистка лобового стекла",
+      "source": "https://www.pexels.com/photo/a-man-wiping-a-car-windshield-8470257/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Работа с кузовом в детейлинг-боксе",
+      "caption": "Работа с кузовом в детейлинг-боксе",
+      "source": "https://www.pexels.com/photo/car-detailing-process-in-workshop-setting-31154218/"
     }
   ],
   "photoEstimate": true,

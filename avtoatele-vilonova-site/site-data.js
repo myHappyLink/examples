@@ -57,27 +57,27 @@ window.SITE_DATA = {
   "gallery": [
     {
       "src": "assets/images/gallery-1.jpg",
-      "alt": "Салон автомобиля",
-      "caption": "Салон автомобиля",
-      "source": "https://www.pexels.com/photo/modern-car-in-black-interior-7290401/"
+      "alt": "Подсветка центральной консоли",
+      "caption": "Подсветка центральной консоли",
+      "source": "https://www.pexels.com/photo/photograph-of-a-car-s-dashboard-5363870/"
     },
     {
       "src": "assets/images/gallery-2.jpg",
-      "alt": "Чистка сиденья",
-      "caption": "Чистка сиденья",
-      "source": "https://www.pexels.com/photo/a-person-deep-cleaning-a-car-seat-5233285/"
+      "alt": "Приборная панель крупным планом",
+      "caption": "Приборная панель крупным планом",
+      "source": "https://www.pexels.com/photo/close-up-of-modern-car-dashboard-5981988/"
     },
     {
       "src": "assets/images/gallery-3.jpg",
-      "alt": "Кузов в боксе",
-      "caption": "Кузов в боксе",
-      "source": "https://unsplash.com/photos/black-car-in-a-garage-VJ13IW_YiCs"
+      "alt": "Чистка стекла автомобиля",
+      "caption": "Чистка стекла автомобиля",
+      "source": "https://www.pexels.com/photo/man-cleaning-car-windows-17648445/"
     },
     {
       "src": "assets/images/gallery-4.jpg",
-      "alt": "Линии кузова",
-      "caption": "Линии кузова",
-      "source": "https://unsplash.com/photos/a-black-car-is-parked-in-front-of-a-garage-neQ8jcGFfOA"
+      "alt": "Полировка боковой панели",
+      "caption": "Полировка боковой панели",
+      "source": "https://www.pexels.com/photo/man-polishing-a-car-14908957/"
     }
   ],
   "photoEstimate": false,
